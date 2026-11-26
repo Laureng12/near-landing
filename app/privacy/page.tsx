@@ -170,7 +170,7 @@ export default function PrivacyPage() {
               <li>Sync your tasks and places across sessions</li>
               <li>Enable household members to share places, tasks, and arrival activity</li>
               <li>Send push notifications for arrivals, departures, and task reminders</li>
-              <li>Provide smart features like recurring item suggestions, proactive trip nudges, meal and recipe suggestions, savings tracking, and weather-aware errand timing</li>
+              <li>Provide smart features like recurring item suggestions, proactive trip nudges, meal and recipe suggestions, and savings tracking</li>
               <li><strong>Personalize your experience</strong> by learning your routines, preferences, and patterns to surface more relevant suggestions, reminders, and in-app content</li>
               <li><strong>Generate aggregated and anonymized insights</strong> from user activity to improve the app and understand usage trends</li>
               <li>Keep the app stable and secure and fix bugs using analytics and diagnostics</li>
@@ -259,7 +259,7 @@ export default function PrivacyPage() {
                   <tr><td>Anthropic (Claude)</td><td>AI classification, planning &amp; image understanding</td><td>Capture text, grocery/meal/recipe/pantry content, receipt text, first names, dietary/allergy facts, calendar summaries, and pantry photos (see &quot;Artificial Intelligence&quot;)</td></tr>
                   <tr><td>OpenAI</td><td>Voice transcription &amp; some recipe generation</td><td>Voice recordings and recipe/meal text</td></tr>
                   <tr><td>Twilio</td><td>SMS verification codes, reminders &amp; invites</td><td>Phone number and message content (e.g., invite links, task titles)</td></tr>
-                  <tr><td>Apple (APNs, WeatherKit, MapKit, Sign in with Apple, App Store)</td><td>Push notifications, weather, maps, sign-in, purchases</td><td>Device token &amp; notification content; coordinates for weather; place search; identity token; purchase validation</td></tr>
+                  <tr><td>Apple (APNs, MapKit, Sign in with Apple, App Store)</td><td>Push notifications, maps, sign-in, purchases</td><td>Device token &amp; notification content; place search; identity token; purchase validation</td></tr>
                   <tr><td>Google</td><td>Sign in with Google (if you use it)</td><td>Google identity token (account ID, email, name)</td></tr>
                   <tr><td>Kroger (optional)</td><td>Grocery search &amp; cart</td><td>Search terms, store location, linked-account token, cart contents</td></tr>
                   <tr><td>Walmart (optional)</td><td>Grocery affiliate handoff</td><td>Product search terms</td></tr>
