@@ -129,7 +129,7 @@ export default function PrivacyPage() {
 
             <h3>Voice Input</h3>
             <p>
-              When you use voice capture to add items by speaking, the recorded audio is sent to our speech-to-text provider (OpenAI) to convert it into text. We use the resulting transcript only to create the tasks, lists, or places you dictated, and we store that transcript with your account so the feature works reliably. Voice input is optional - you can always type instead. Cloud transcription runs only after you grant in-app consent for AI features; if you have not granted consent, or your device supports on-device transcription, voice is transcribed locally on your device without the audio leaving it.
+              When you use voice capture to add items by speaking, you choose how it is transcribed. Until you grant in-app consent for AI features, voice is transcribed on your device and the audio never leaves it. After you grant consent, the recorded audio is sent to our speech-to-text provider (OpenAI) to convert it into text for higher accuracy; we use the resulting transcript only to create the tasks, lists, or places you dictated, and we store that transcript with your account so the feature works reliably. Voice input is optional - you can always type instead, and you can change your AI consent any time in Settings.
             </p>
 
             <h3>Photos &amp; Images</h3>
