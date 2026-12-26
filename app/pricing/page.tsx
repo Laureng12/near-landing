@@ -66,8 +66,8 @@ export default function PricingPage() {
             </h1>
             <p className="priceSub">
               Location reminders, shared lists, voice capture and restock
-              nudges are included. Upgrade to Pro for unlimited AI meal plans,
-              proactive restock reminders, and help breaking goals into steps.
+              nudges are included. Upgrade to Pro for unlimited AI meal plans
+              and proactive restock reminders.
             </p>
             <div className="priceToggle" role="group" aria-label="Billing period">
               <button

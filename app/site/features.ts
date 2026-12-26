@@ -59,7 +59,7 @@ export const capabilities: Capability[] = [
   },
   {
     id: "unlimited-everything",
-    name: "Unlimited tasks, places and goals",
+    name: "Unlimited tasks and places",
     plan: "free",
     availability: "live",
     onPricing: true,
@@ -129,14 +129,11 @@ export const capabilities: Capability[] = [
     // false — the only path that actually auto-adds is the FREE earned per-item one).
     evidence: "Proactive daily restock reminders (suggestion-first, tap to add). Free tier gets occasional restock nudges; GroceryPattern and HouseholdObservationState hold rows.",
   },
-  {
-    id: "goal-breakdown",
-    name: "Breaks a goal into the steps it actually takes",
-    plan: "pro",
-    availability: "live",
-    onPricing: true,
-    evidence: "Goal AI breakdown; breakdown-goal and breakdown-task are metered Pro AI paths.",
-  },
+  // BRAND-02: the "breaks a goal into steps" claim is removed from the sellable
+  // rows — the shipped app has no goal-CREATION path (the iOS paywall comparison
+  // dropped the goal row for the same reason), so there is no goal to break down.
+  // breakdown-task remains a backend path but is not marketed as a goal feature.
+  // Restore a row here only when a goal-creation journey actually ships.
   {
     id: "spending-insights",
     name: "Spending insights and receipts",
